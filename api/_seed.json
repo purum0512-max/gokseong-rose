@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "노스탤지어", "latin": "Nostalgie", "kind": "유럽 장미", "tone": "크림·체리", "feature": "크림빛 둥근 꽃송이에 체리색이 번져요. 독일 로젠 탄타우의 1995년 장미이고, 향은 가볍고 부드러워요.", "location": "", "source_name": "로젠 탄타우", "source_url": "https://www.rosen-tantau.com/en/nostalgie-525" },
+  { "id": 2, "name": "안달루시엔", "latin": "Andalusien", "kind": "유럽 장미", "tone": "빨강", "feature": "벨벳처럼 윤이 나는 짙은 붉은색 장미예요. 독일 코르데스가 만들었어요. 향은 없어서, 색으로 기억하게 되는 꽃이에요.", "location": "", "source_name": "아겔 로젠", "source_url": "https://www.agel-rosen.de/en/rose/1403-buy-andalusien/" },
+  { "id": 3, "name": "로즈마리 하크니스", "latin": "Rosemary Harkness", "kind": "유럽 장미", "tone": "주황·분홍", "feature": "주황과 분홍이 따뜻하게 섞인 겹꽃이에요. 꽃이 12cm까지 크게 피고 향이 아주 진해요.", "location": "", "source_name": "영국왕립원예협회", "source_url": "https://www.rhs.org.uk/plants/92685/rosa-rosemary-harkness-harrowbond-ht/details" },
+  { "id": 4, "name": "톰톰", "latin": "Tom Tom", "kind": "기타", "tone": "분홍", "feature": "진한 분홍 겹꽃이 송이송이 모여 피어요. 키가 75cm쯤으로 낮고, 여름부터 가을까지 되풀이해 꽃을 피워요.", "location": "", "source_name": "영국왕립원예협회", "source_url": "https://www.rhs.org.uk/plants/98491/rosa-tom-tom-f/details" }
+]

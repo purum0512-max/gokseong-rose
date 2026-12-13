@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { background: #260a18; color: #f7e3de; font: 400 1.0625rem/1.6 "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 40rem; margin: auto; padding: 1.5rem 1.25rem 5rem; }
+h1 { font-size: 1.6rem; line-height: 1.3; }
+a { color: inherit; display: inline-block; padding: .75rem 0; }
+small { display: block; color: #d9aeb0; font-size: .9rem; font-weight: 400; }
+:focus-visible { outline: 3px solid #f7e3de; outline-offset: 2px; }
+button { min-height: 3rem; padding: 0 1.1rem; border: 1px solid #a97a85; border-radius: .6rem; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+button.primary { background: #f7e3de; border-color: #f7e3de; color: #260a18; font-weight: 600; }
+button:disabled { opacity: .55; cursor: wait; }
+.wide { width: 100%; }
+input, select, textarea { width: 100%; min-height: 3rem; padding: .7rem .85rem; border: 1px solid #a97a85; border-radius: .6rem; background: #3a1025; color: inherit; font: inherit; font-weight: 400; }
+input::placeholder { color: #c29aa1; }
+.login { display: grid; gap: .9rem; max-width: 22rem; margin: 18vh auto 0; }
+.top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem; }
+.msg { min-height: 1.6em; margin: .5rem 0; color: #ffd0c4; }
+#list { list-style: none; padding: 0; margin: .5rem 0 1.5rem; }
+#list li { display: grid; grid-template-columns: 4.5rem 1fr auto; gap: 1rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid #5d2a3e; }
+#list li.off strong { color: #d9aeb0; }
+.thumb { width: 4.5rem; height: 4.5rem; object-fit: cover; border-radius: .4rem; background: #3a1025; display: grid; place-items: center; text-align: center; font-size: .8rem; color: #d9aeb0; }
+#edit label { display: grid; gap: .35rem; margin-bottom: 1.1rem; font-weight: 600; }
+#edit .check { display: flex; align-items: center; gap: .7rem; min-height: 3rem; }
+.check input { width: 1.5rem; min-height: 1.5rem; height: 1.5rem; flex: none; }
+.photo { margin-bottom: 1.1rem; display: grid; gap: .5rem; }
+.photo label { margin: 0 !important; }
+#preview { width: 100%; max-height: 22rem; object-fit: contain; border-radius: .6rem; background: #3a1025; }

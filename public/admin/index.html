@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>장미 관리</title>
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/admin.css">
+</head>
+<body>
+<main>
+  <form id="login" class="login">
+    <h1>장미 관리</h1>
+    <label for="pw">비밀번호</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="primary">들어가기</button>
+    <p id="login-msg" class="msg" role="alert"></p>
+  </form>
+
+  <section id="app" hidden>
+    <header class="top">
+      <div><h1>장미 관리</h1><p id="count"></p></div>
+      <button id="logout" type="button">나가기</button>
+    </header>
+    <button id="add" class="primary wide" type="button">장미 추가</button>
+    <p id="app-msg" class="msg" role="status"></p>
+    <ul id="list"></ul>
+    <p><a href="/" target="_blank" rel="noopener">내 사이트 보기</a></p>
+  </section>
+
+  <form id="edit" hidden novalidate>
+    <header class="top"><h1 id="edit-title">장미 추가</h1><button id="back" type="button">목록으로</button></header>
+    <label>이름 (필수)<input name="name" maxlength="60" required></label>
+    <label>영문 이름<input name="latin" maxlength="80"></label>
+    <label>종류<select name="kind"><option>올드로즈</option><option>유럽 장미</option><option>기타</option></select></label>
+    <label>꽃 색<select name="tone"><option>미정</option><option>크림·체리</option><option>빨강</option><option>분홍</option><option>주황·분홍</option><option>노랑</option><option>하양</option><option>보라</option></select><small>사진이 없을 때 이 색으로 그림을 그려요.</small></label>
+    <label>특징<textarea name="feature" rows="4" maxlength="400"></textarea></label>
+    <label>공원 안 위치<input name="location" maxlength="100" placeholder="예: 영국 장미원 입구"></label>
+    <label>특징 출처<input name="source_name" maxlength="60" placeholder="예: 현장 안내판"></label>
+    <label>출처 주소<input name="source_url" type="url" maxlength="400" placeholder="https://"></label>
+    <div class="photo">
+      <img id="preview" alt="지금 사진" hidden>
+      <label for="file">사진</label>
+      <input id="file" type="file" accept="image/*">
+      <small>직접 찍었거나 사용 허락을 받은 사진만 올려 주세요. 촬영 위치 정보는 지우고 올려요.</small>
+      <button id="unphoto" type="button" hidden>사진 빼기</button>
+    </div>
+    <label class="check"><input name="visible" type="checkbox"> 사이트에 공개하기</label>
+    <p id="edit-msg" class="msg" role="alert"></p>
+    <button id="save" class="primary wide">저장</button>
+  </form>
+</main>
+<script src="/assets/admin.js" defer></script>
+</body>
+</html>
